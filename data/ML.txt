@@ -1,0 +1,1 @@
+Machine learning is a subset of artificial intelligence (AI) that focuses on the development of algorithms and statistical models that enable computers to perform tasks without explicit instructions. It allows systems to learn from data, identify patterns, and make decisions with minimal human intervention.
